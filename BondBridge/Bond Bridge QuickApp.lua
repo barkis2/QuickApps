@@ -67,26 +67,18 @@
 
 -- Configured Window Blinds/Groups
 local tBlinds = {
-    {id="1857ba8d303ae9b7",type="devices",name="Kitchen Window Shade"},
-    {id="cf6e1c054c19942b",type="devices",name="Master Transom Shade"},
-    {id="65026f1e919a7eed",type="devices",name="Master Bath Shade"},
-    {id="afe67dd0a78d2e3b",type="devices",name="Guest Transom Shade"},
-    {id="449b1916e8b2d260",type="groups",name="Master Bedroom Shades"},
+    --Example:
     --{id="",type="",name=""},
+    --{id="0000000000000000",type="devices",name="Kitchen Window Shade"},
 }
 local numBlinds = 0         -- DO NOT MODIFY
 local selectedBlind = 1     -- DO NOT MODIFY
 
 -- Configured Scenes
 local tScenes = {
-    {id="9d193702521301b7",name="Open All Shades"},
-    {id="77e35c312357b8fd",name="Open Kitchen Shade"},
-    {id="07a3d7035620e846",name="Open Master Bedroom Shades"},
-    {id="38c8bcdf8f7cf474",name="Close All Shades"},
-    {id="8483ecff693a0e6d",name="Close Fixed Shades"},
-    {id="5588e011daaba25e",name="Close Kitchen Shade"},
-    {id="32c60e1205c948fc",name="Close Master Bedroom Shades"}
+    --Example:
     --{id="",name=""},
+    --{id="0000000000000000",name="Open All Shades"},
 }
 local numScenes = 0         -- DO NOT MODIFY
 local selectedScene = 1     -- DO NOT MODIFY
